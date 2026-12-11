@@ -413,7 +413,7 @@
     .hero {
       margin-top: 80px;
     }
-  </style>
+  .registration-panel{background:#fff;border:1px solid #e3eaf0;border-radius:20px;padding:clamp(22px,4vw,42px);box-shadow:0 15px 45px rgba(26,58,110,.08)}.registration-heading{margin-bottom:28px}.registration-kicker{color:var(--primary-color);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.registration-heading h2,.registration-success h2{font-family:'Playfair Display',serif;color:var(--dark-color);margin:10px 0}.registration-heading p,.registration-success p{color:#667085;line-height:1.65}.registration-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.registration-field{display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:700;color:#34495b}.registration-field:has(textarea){grid-column:1/-1}.registration-field input,.registration-field select,.registration-field textarea{width:100%;border:1px solid #dbe4e9;border-radius:10px;padding:13px 14px;background:#fbfcfd;color:#172b3b;font:500 15px 'Roboto',sans-serif;outline:none}.registration-field input:focus,.registration-field select:focus,.registration-field textarea:focus{border-color:var(--primary-color);box-shadow:0 0 0 3px rgba(44,90,160,.1)}.registration-field textarea{resize:vertical;min-height:90px}.field-help{font-size:11px;font-weight:400;color:#6c757d}.registration-submit{width:100%;display:flex;justify-content:space-between;align-items:center;margin-top:24px;padding:16px 20px;border:0;border-radius:10px;background:linear-gradient(110deg,var(--primary-color),var(--primary-dark));color:#fff;font-weight:700;cursor:pointer}.registration-submit:disabled{opacity:.65;cursor:wait}.registration-privacy{text-align:center;color:#87919b;font-size:11px;margin:14px 0 0}.registration-status{padding:12px 14px;border-radius:10px;font-size:13px}.registration-status.error{background:#fff1f0;color:#9b2720}.registration-status.info{background:#eef4fb;color:#254e7f}.registration-honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}.registration-success{text-align:center;padding:24px 8px}.success-mark{width:58px;height:58px;margin:0 auto 20px;display:grid;place-items:center;border-radius:50%;background:#e6f4ef;color:#187052;font-size:30px}.registration-reference{font-size:12px;overflow-wrap:anywhere}.registration-closed,.registration-error{text-align:center;padding:24px}.registration-error button{padding:10px 16px;border:0;border-radius:8px;background:var(--primary-color);color:#fff}@media(max-width:768px){.registration-grid{grid-template-columns:1fr}.registration-field:has(textarea){grid-column:auto}}</style>
 </head>
 <body>
   <header id="main-header">
@@ -499,12 +499,7 @@
           <h2>Inscríbete al Curso de Hebreo Bíblico</h2>
           <p>Completa el siguiente formulario para reservar tu lugar en el curso. Aprenderás desde lo más básico hasta poder leer pasajes bíblicos en su idioma original.</p>
           
-          <iframe 
-            src="https://docs.google.com/forms/d/e/1FAIpQLSeAqdRKsfSCTBFTV_rlHe6VYKkuWuHKt9g3fXx0Z-_RVwE06w/viewform?embedded=true" 
-            class="form-iframe" 
-            title="Formulario de inscripción al curso de Hebreo Bíblico">
-            Cargando formulario…
-          </iframe>
+          <div class="registration-panel"><div id="registration-root" data-course-slug="hebreo-biblico"><p>Cargando formulario seguro…</p></div></div>
         </div>
       </div>
     </section>
@@ -574,6 +569,7 @@
   </script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0"></script>
   <script src="supabase-client.js"></script>
+  <script src="registration.js"></script>
 </body>
 
 </html>
